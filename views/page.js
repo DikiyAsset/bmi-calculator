@@ -17,7 +17,7 @@ function renderPage({ result, error, values = {} } = {}) {
 </head>
 <body>
   <main class="card">
-    <h1>BMI Calculator</h1>
+    <h1>Body Mass calculator</h1>
     <form action="/calculate-bmi" method="POST">
       <label for="weight">Weight (kg)</label>
       <input type="number" id="weight" name="weight" step="any" min="0.01"
